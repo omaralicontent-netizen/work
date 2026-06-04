@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Omar Ali | Portfolio</title>
+
+<style>
+:root{
+  --bg:#05070f;
+  --glass: rgba(255,255,255,0.06);
+  --glass2: rgba(255,255,255,0.1);
+  --blue:#3b82f6;
+  --yellow:#facc15;
+  --text:#e5e7eb;
+}
+
+*{box-sizing:border-box}
+
+body{
+  margin:0;
+  font-family: Arial, sans-serif;
+  background: radial-gradient(circle at top, #111827, #05070f);
+  color:var(--text);
+}
+
+/* Glass Card */
+.card{
+  background:var(--glass);
+  backdrop-filter: blur(18px);
+  border:1px solid rgba(255,255,255,0.08);
+  border-radius:18px;
+  padding:25px;
+  margin:20px;
+  box-shadow:0 0 30px rgba(59,130,246,0.08);
+}
+
+/* Hero */
+.hero{
+  text-align:center;
+  padding:90px 20px;
+}
+
+.hero h1{
+  font-size:42px;
+  color:var(--yellow);
+}
+
+.hero p{
+  max-width:700px;
+  margin:auto;
+  color:#cbd5e1;
+}
+
+.btn{
+  display:inline-block;
+  margin-top:20px;
+  padding:12px 18px;
+  background:var(--blue);
+  border-radius:10px;
+  color:white;
+  text-decoration:none;
+  font-weight:bold;
+  transition:0.3s;
+}
+
+.btn:hover{
+  transform:translateY(-3px);
+}
+
+/* Titles */
+h2{
+  color:var(--yellow);
+  margin-bottom:15px;
+}
+
+/* grid */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:15px;
+}
+
+/* video */
+iframe{
+  width:100%;
+  border-radius:12px;
+}
+
+/* automation card */
+.auto-card{
+  background:var(--glass2);
+  padding:18px;
+  border-radius:14px;
+  border:1px solid rgba(255,255,255,0.08);
+  transition:.3s;
+}
+
+.auto-card:hover{
+  transform:translateY(-5px);
+  box-shadow:0 10px 30px rgba(0,0,0,0.4);
+}
+
+/* CTA */
+.cta{
+  text-align:center;
+  padding:40px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <h1>Omar Ali</h1>
+  <p>Video Editor & Automation Builder</p>
+  <p>I help creators and businesses grow through high-retention short-form videos and smart automation systems.</p>
+  <p>50+ videos • 300K+ views</p>
+  <a class="btn" href="mailto:omarali.content@gmail.com">👉 Contact Me</a>
+</section>
+
+<!-- WHAT I DO -->
+<section class="card">
+  <h2>WHAT I DO</h2>
+
+  <div class="grid">
+    <div>
+      <h3>🟣 Video Editing</h3>
+      <p>Reels, TikTok, Shorts, podcasts, documentary edits, business content optimized for retention and engagement.</p>
+    </div>
+
+    <div>
+      <h3>🔵 Automation & AI Systems</h3>
+      <p>n8n workflows, Google Sheets automation, AI agents, and content pipelines that reduce manual work and scale operations.</p>
+    </div>
+  </div>
+</section>
+
+<!-- RESULTS -->
+<section class="card">
+  <h2>RESULTS</h2>
+  <ul>
+    <li>50+ videos published</li>
+    <li>300,000+ total views</li>
+    <li>Experience in viral short-form content</li>
+    <li>Automation systems deployed for creators and businesses</li>
+  </ul>
+</section>
+
+<!-- VIDEOS -->
+<section class="card">
+  <h2>🎬 VIDEO PORTFOLIO</h2>
+
+  <div class="grid">
+
+    <div>
+      <iframe src="https://www.youtube.com/embed/19i8r3UqEXU"></iframe>
+      <p><b>Personal Branding Video</b> — clean pacing, minimal design, retention-focused storytelling.</p>
+      <a class="btn" href="mailto:omarali.content@gmail.com?subject=Video%20Editing%20Project">Contact</a>
+    </div>
+
+    <div>
+      <iframe src="https://www.youtube.com/embed/Jb-Kd8DH8ww"></iframe>
+      <p><b>Documentary - Alexandria</b> — cinematic storytelling with mood-driven pacing.</p>
+      <a class="btn" href="mailto:omarali.content@gmail.com?subject=Video%20Editing%20Project">Contact</a>
+    </div>
+
+    <div>
+      <iframe src="https://www.youtube.com/embed/AD_7hyobhtc"></iframe>
+      <p><b>Podcast Clip Editing</b> — structured for maximum retention and clarity.</p>
+      <a class="btn" href="mailto:omarali.content@gmail.com?subject=Podcast%20Editing">Contact</a>
+    </div>
+
+  </div>
+</section>
+
+<!-- AUTOMATION PROJECTS -->
+<section class="card">
+  <h2>⚙️ AUTOMATION PROJECTS</h2>
+
+  <div class="grid">
+
+    <div class="auto-card">
+      <h3>Content Repurposing System</h3>
+      <p><b>Problem:</b> Long-form content is slow to convert into short-form clips.</p>
+      <p><b>Solution:</b> AI + n8n + Google Sheets workflow that extracts clip ideas automatically.</p>
+      <p><b>Execution:</b> Input → AI processing → structured output in Sheets for editors.</p>
+      <p><b>Impact:</b> ~70% reduction in planning time and faster content production cycles.</p>
+    </div>
+
+    <div class="auto-card">
+      <h3>Lead Capture Automation</h3>
+      <p><b>Problem:</b> Delayed follow-ups cause loss of potential clients.</p>
+      <p><b>Solution:</b> Automated lead system using forms + Sheets + email automation.</p>
+      <p><b>Execution:</b> Instant capture → classification → auto email response.</p>
+      <p><b>Impact:</b> Faster response time + reduced sales workload.</p>
+    </div>
+
+    <div class="auto-card">
+      <h3>Social Media Scheduler</h3>
+      <p><b>Problem:</b> Inconsistent posting across platforms.</p>
+      <p><b>Solution:</b> Centralized scheduling system with reminders.</p>
+      <p><b>Execution:</b> Content pipeline from idea → schedule → publish tracking.</p>
+      <p><b>Impact:</b> +80% improvement in consistency.</p>
+    </div>
+
+    <div class="auto-card">
+      <h3>Viral Breakdown System</h3>
+      <p><b>Problem:</b> No clear understanding of viral structure.</p>
+      <p><b>Solution:</b> System that analyzes hooks, pacing, and retention patterns.</p>
+      <p><b>Execution:</b> Viral videos → breakdown → reusable templates.</p>
+      <p><b>Impact:</b> Improved content strategy and repeatable virality patterns.</p>
+    </div>
+
+    <div class="auto-card">
+      <h3>Auto Clip Generator</h3>
+      <p><b>Problem:</b> Manual clipping from long videos is inefficient.</p>
+      <p><b>Solution:</b> AI-assisted detection of highlight moments.</p>
+      <p><b>Execution:</b> Timestamp suggestions → structured clip list.</p>
+      <p><b>Impact:</b> ~60% faster editing workflow.</p>
+    </div>
+
+    <div class="auto-card">
+      <h3>Personal Productivity System</h3>
+      <p><b>Problem:</b> Fragmented task management across tools.</p>
+      <p><b>Solution:</b> Unified system using Notion + Sheets + n8n.</p>
+      <p><b>Execution:</b> Tasks + ideas centralized and auto-synced.</p>
+      <p><b>Impact:</b> Better focus and reduced manual tracking.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="card">
+  <h2>SERVICES</h2>
+  <p>Short-form editing • Podcast clips • Automation systems • AI workflows</p>
+</section>
+
+<!-- ABOUT -->
+<section class="card">
+  <h2>ABOUT ME</h2>
+  <p>
+    I started as a content creator and reached 300K+ views through short-form content.
+    Now I combine video editing and automation systems to help creators and businesses scale efficiently.
+  </p>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section class="card">
+  <h2>CERTIFICATIONS</h2>
+
+  <div class="grid">
+    <div class="auto-card">Google Sheets Automation</div>
+    <div class="auto-card">n8n Workflow Systems</div>
+    <div class="auto-card">AI Automation Tools</div>
+    <div class="auto-card">Video Editing & Storytelling</div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta card">
+  <h2>Ready to work together?</h2>
+  <p>Let’s build content or systems that actually perform.</p>
+  <a class="btn" href="mailto:omarali.content@gmail.com">Contact Me</a>
+</section>
+
+</body>
+</html>
